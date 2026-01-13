@@ -1,0 +1,2 @@
+# authService
+gRPC authorization service
